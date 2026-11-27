@@ -13,8 +13,7 @@ Built with plain PHP and MySQL (MariaDB) on XAMPP.
 
 1. Copy the `OSMan` folder into `C:\xampp\htdocs\`.
 2. Start **Apache** and **MySQL** in the XAMPP Control Panel.
-3. Open phpMyAdmin at `http://localhost/phpmyadmin` and create a database named `osman_db`.
-4. Select `osman_db`, open the **SQL** tab, paste the contents of `db_query.txt` and click **Go**.
-5. Open `http://localhost/OSMan/` in your browser.
+3. Open phpMyAdmin at `http://localhost/phpmyadmin`, go to the **Import** tab, choose `supplies.sql` and click **Import**. This creates the `osman_db` database, the `supplies` table and some sample supplies.
+4. Open `http://localhost/OSMan/` in your browser.
 
 The connection settings are in `db.php` (host `localhost`, user `root`, no password, database `osman_db`). Change them there if your setup is different.
